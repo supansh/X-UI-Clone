@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title class="text-white">Home/X</title>
+  <link rel="stylesheet" href="src/output.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+  <link rel="icon" type="image/svg+xml" href="https://abs.twimg.com/favicons/twitter.3.ico">
+
+</head>
+
+<body class="bg-black text-white ">
+  <div class="flex mx-auto container ">
+    <div class="first w-[350px] h-screen sticky top-0 pt-[4px] px-4 overflow-y-auto">
+      <div class="logo invert h-[35px] ml-1 mt-1">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="w-[32px] h-[32px]  m-auto">
+          <path
+            d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"
+            fill="black" />
+        </svg>
+      </div>
+      <div class="sidebar sticky top-0 pt-[30px] ">
+
+        <ul class="flex flex-col text-xl font-semibold  ">
+          <li class="flex items-center gap-3 w-fit hover:bg-gray-900 hover:rounded-full hover:cursor-pointer px-5 py-3">
+            <span class="material-symbols-outlined w-[32px] h-[32px] text-[32px]">home</span>Home
+          </li>
+          <li class="flex items-center gap-3 w-fit hover:bg-gray-900 hover:rounded-full hover:cursor-pointer px-5 py-3">
+            <span class="material-symbols-outlined w-[32px] h-[32px] text-[32px]">manage_search</span>Explore
+          </li>
+          <li class="flex items-center gap-3 w-fit hover:bg-gray-900 hover:rounded-full hover:cursor-pointer px-5 py-3">
+            <span class="material-symbols-outlined w-[32px] h-[32px] text-[32px]">notifications</span>Notifications
+          </li>
+          <li class="flex items-center gap-3 w-fit hover:bg-gray-900 hover:rounded-full hover:cursor-pointer px-5 py-3">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+              class="w-[32px] h-[32px] fill-current text-white">
+              <path
+                d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zm0 2v.01L12 13l8-7.99V6H4zm0 12V8.98l7.03 6.03a1 1 0 0 0 1.27 0L20 8.98V18H4z" />
+            </svg>
+            Messages
+          </li>
+          <li class="flex items-center gap-3 w-fit hover:bg-gray-900 hover:rounded-full hover:cursor-pointer px-5 py-3">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" class="w-[32px] h-[32px]">
+              <rect x="0" y="0" width="120" height="120" fill="white" />
+              <rect x="10" y="10" width="100" height="100" fill="black" />
+              <rect x="55" y="20" width="10" height="80" fill="white" transform="rotate(45 60 60)" />
+            </svg>
+            Grok
+          </li>
+          <li class="flex items-center gap-3 w-fit hover:bg-gray-900 hover:rounded-full hover:cursor-pointer px-5 py-3">
+            <span class="material-symbols-outlined w-[32px] h-[32px] text-[32px]">lists</span>Lists
+          </li>
+          <li class="flex items-center gap-3 w-fit hover:bg-gray-900 hover:rounded-full hover:cursor-pointer px-5 py-3">
+            <span class="material-symbols-outlined w-[32px] h-[32px] text-[32px]">bookmark</span>Bookmarks
+          </li>
+          <li class="flex items-center gap-3 w-fit hover:bg-gray-900 hover:rounded-full hover:cursor-pointer px-5 py-3">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+              class="w-[32px] h-[32px] fill-current text-white">
+              <circle cx="6" cy="8" r="2" />
+              <path d="M4 12c0-1.1.9-2 2-2h0c1.1 0 2 .9 2 2v2H4v-2z" />
+              <circle cx="12" cy="6" r="2" />
+              <path d="M10 10c0-1.1.9-2 2-2h0c1.1 0 2 .9 2 2v2h-4v-2z" />
+              <circle cx="18" cy="8" r="2" />
+              <path d="M16 12c0-1.1.9-2 2-2h0c1.1 0 2 .9 2 2v2h-4v-2z" />
+            </svg>
+            Communities
+          </li>
+          <li class="flex items-center gap-3 w-fit hover:bg-gray-900 hover:rounded-full hover:cursor-pointer px-5 py-3">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+              class="w-[32px] h-[32px] fill-current text-white">
+              <path
+                d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+            </svg>
+            Premium
+          </li>
+          <li class="flex items-center gap-3 w-fit hover:bg-gray-900 hover:rounded-full hover:cursor-pointer px-5 py-3">
+            <span class="material-symbols-outlined w-[32px] h-[32px] text-[32px]">person</span>Profile
+          </li>
+          <li class="flex items-center gap-3 w-fit hover:bg-gray-900 hover:rounded-full hover:cursor-pointer px-5 py-3">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+              class="w-[32px] h-[32px] fill-current text-white">
+              <circle cx="5" cy="12" r="2" />
+              <circle cx="12" cy="12" r="2" />
+              <circle cx="19" cy="12" r="2" />
+            </svg>
+            More
+          </li>
+        </ul>
+
+      </div>
+      <button
+        class="post bg-blue-600 text-xl text-white font-bold hover:bg-blue-500 w-[80%] hover:cursor-pointer mt-[10px] rounded-full p-[10px]">Post</button>
+
+      <div class="userprofile   w-full mt-10">
+        <div
+          class="flex rounded-full justify-between items-center px-4 py-3 hover:bg-[#1d1f23] cursor-pointer transition">
+          <div class="flex gap-3 items-center">
+            <img class="w-10 h-10 rounded-full shrink-0"
+              src="https://img.freepik.com/premium-vector/sa-initial-letter-logo-design-vector-template_567288-1260.jpg"
+              class=" rounded-full" alt="react" />
+            <div>
+              <div class="font-semibold text-[15px]">Supansh Agrawal</div>
+              <div class="text-gray-500 text-sm">@bhopali_coder</div>
+            </div>
+          </div>
+          <div>...</div>
+
+
+        </div>
+      </div>
+
+    </div>
+    <div class="second border border-gray-800 border-y-black w-full ">
+
+      <div class="top sticky top-0 bg-black backdrop-blur-3xl p-[7px] opacity-70  m-3 flex text-xl ">
+        <div class=" font-bold left w-1/2 flex justify-center hover:cursor-pointer">For you</div>
+        <div class=" font-bold right w-1/2  flex justify-center hover:cursor-pointer">Following</div>
+        <div class="settings pr-[10px] hover:cursor-pointer"><span class="material-symbols-outlined">
+            settings
+          </span></div>
+      </div>
+      <div class="line h-[1px] w-full bg-gray-800"></div>
+      <div class="whatishapp h-[110px] flex gap-4">
+        <div class="img h-[50px]"></div>
+        <img src="https://img.freepik.com/premium-vector/sa-initial-letter-logo-design-vector-template_567288-1260.jpg"
+          class=" rounded-full" alt="">
+        <input type="text" class="w-full bg-black text-white   text-xl outline-none h-[110px]"
+          placeholder="What is happening?!">
+      </div>
+      <div class="flex items-center font-semibold gap-[7px] text-[20px] my-[10px] text-blue-500   pl-[150px]">
+        <span class="material-symbols-outlined">globe</span>
+        <span>Everyone can reply</span>
+
+      </div>
+      <div class="line h-[1px] w-[90%] ml-[50px] bg-gray-800"></div>
+      <div class="flex justify-between">
+        <div class="icon flex gap-[15px] ml-[50px] my-[15px] text-blue-500"><span
+            class="material-symbols-outlined cursor-pointer">
+            image
+          </span>
+          <span class="material-symbols-outlined cursor-pointer">
+            gif
+          </span>
+          <span class="material-symbols-outlined cursor-pointer">
+            sentiment_satisfied
+          </span>
+          <span class="material-symbols-outlined cursor-pointer">
+            calendar_month
+          </span>
+          <span class="material-symbols-outlined cursor-pointer">
+            pin_drop
+          </span>
+        </div>
+        <button
+          class="post bg-blue-600 text-xl text-white font-bold hover:bg-blue-500 w-[10%]  my-[20px] p-[5px] mr-[10px] hover:cursor-pointer rounded-full ">Tweet</button>
+      </div>
+
+      <div class="line h-[1px] w-full bg-gray-800"></div>
+
+
+      <div class="post  pt-[10px] pl-[10px] ">
+        <div class="flex">
+          <div class="image h-[50px]">
+            <img class="w-[60px] rounded-full"
+              src="https://assets.upstox.com/content/assets/images/news/shutterstock2546423521-1-1.webp" alt="">
+          </div>
+          <div class="content my-3">
+            <span class="font-bold hover:underline cursor-pointer text-white">Elon Musk</span> <span
+              class="text-gray-500">@ElonMusk · 6h </span>
+            <div class="postimg "> I spent $44 billion for this app and now Lizard boy just
+              decided to hit copy and paste.
+
+              It’s personal now.
+
+              See you in the cage, Zuck.
+              <div class="images w-full pt-[10px]  "><img
+                  src="https://assets.bwbx.io/images/users/iqjWHBFdfxIU/ikZbj_zpTumE/v0/-1x-1.webp"
+                  class=" w-full h-[500px]" alt=""></div>
+              <div class="icons flex justify-between mx-4 my-4 text-sm text-gray-600">
+                <div
+                  class="icon flex items-center justify-center hover:text-blue-500 hover:bg-gray-900 hover:rounded-full p-1 hover:cursor-pointer">
+                  <span class="material-symbols-outlined">
+                    chat_bubble
+                  </span> 1k
+                </div>
+                <div
+                  class="icon flex items-center justify-center hover:text-green-500 hover:bg-gray-900 hover:rounded-full p-1 hover:cursor-pointer">
+                  <span class="material-symbols-outlined">
+                    repeat
+                  </span> 1k
+                </div>
+                <div
+                  class="icon flex items-center justify-center hover:text-pink-500 hover:bg-gray-900 hover:rounded-full p-1 hover:cursor-pointer">
+                  <span class="material-symbols-outlined">
+                    Favorite
+                  </span> 1k
+                </div>
+                <div
+                  class="icon flex items-center justify-center hover:text-blue-500 hover:bg-gray-900 hover:rounded-full p-1 hover:cursor-pointer">
+                  <span class="material-symbols-outlined">
+                    bar_chart
+                  </span> 1k
+                </div>
+                <div class="hover:cursor-pointer">
+                  <span class="material-symbols-outlined">
+                    bookmark
+                  </span>
+                  <span class="material-symbols-outlined">
+                    upload
+                  </span>
+                </div>
+              </div>
+
+
+
+            </div>
+          </div>
+        </div>
+        <div class="line h-[1px] w-full  bg-gray-800"></div>
+
+      </div>
+
+      <div class="post  pt-[10px] pl-[10px] ">
+        <div class="flex">
+
+          <img class="w-[60px] h-[70px] rounded-full"
+            src="https://assets.upstox.com/content/assets/images/news/shutterstock2546423521-1-1.webp" alt="">
+
+          <div class="content my-3">
+            <span class="font-bold hover:underline cursor-pointer text-white">Elon Musk</span> <span
+              class="text-gray-500">@ElonMusk · 6h </span>
+            <div class="postimg "> I spent $44 billion for this app and now Lizard boy just
+              decided to hit copy and paste.
+
+              It’s personal now.
+
+              See you in the cage, Zuck.
+              <div class="images w-full pt-[10px]  "><img
+                  src="https://assets.bwbx.io/images/users/iqjWHBFdfxIU/ikZbj_zpTumE/v0/-1x-1.webp"
+                  class=" w-full h-[500px]" alt=""></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="icons flex justify-between mx-4 my-4 text-sm text-gray-600">
+        <div
+          class="icon flex items-center justify-center hover:text-blue-500 hover:bg-gray-900 hover:rounded-full p-1 hover:cursor-pointer">
+          <span class="material-symbols-outlined">
+            chat_bubble
+          </span> 1k
+        </div>
+        <div
+          class="icon flex items-center justify-center hover:text-green-500 hover:bg-gray-900 hover:rounded-full p-1 hover:cursor-pointer">
+          <span class="material-symbols-outlined">
+            repeat
+          </span> 1k
+        </div>
+        <div
+          class="icon flex items-center justify-center hover:text-pink-500 hover:bg-gray-900 hover:rounded-full p-1 hover:cursor-pointer">
+          <span class="material-symbols-outlined">
+            Favorite
+          </span> 1k
+        </div>
+        <div
+          class="icon flex items-center justify-center hover:text-blue-500 hover:bg-gray-900 hover:rounded-full p-1 hover:cursor-pointer">
+          <span class="material-symbols-outlined">
+            bar_chart
+          </span> 1k
+        </div>
+        <div class="hover:cursor-pointer">
+          <span class="material-symbols-outlined">
+            bookmark
+          </span>
+          <span class="material-symbols-outlined">
+            upload
+          </span>
+        </div>
+      </div>
+      <div class="line h-[1px] w-full bg-gray-800"></div>
+
+
+      <div class="post  pt-[10px] pl-[10px] ">
+        <div class="flex">
+          <div class="image h-[50px]">
+            <img class="w-[60px] rounded-full"
+              src="https://assets.upstox.com/content/assets/images/news/shutterstock2546423521-1-1.webp" alt="">
+          </div>
+          <div class="content my-3">
+            <span class="font-bold hover:underline cursor-pointer text-white">Elon Musk</span> <span
+              class="text-gray-500">@ElonMusk · 6h </span>
+            <div class="postimg "> I spent $44 billion for this app and now Lizard boy just
+              decided to hit copy and paste.
+
+              It’s personal now.
+
+              See you in the cage, Zuck.
+              <div class="images w-full pt-[10px]  "><img
+                  src="https://assets.bwbx.io/images/users/iqjWHBFdfxIU/ikZbj_zpTumE/v0/-1x-1.webp"
+                  class=" w-full h-[500px]" alt=""></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="icons flex justify-between mx-4 my-4 text-sm text-gray-600">
+        <div
+          class="icon flex items-center justify-center hover:text-blue-500 hover:bg-gray-900 hover:rounded-full p-1 hover:cursor-pointer">
+          <span class="material-symbols-outlined">
+            chat_bubble
+          </span> 1k
+        </div>
+        <div
+          class="icon flex items-center justify-center hover:text-green-500 hover:bg-gray-900 hover:rounded-full p-1 hover:cursor-pointer">
+          <span class="material-symbols-outlined">
+            repeat
+          </span> 1k
+        </div>
+        <div
+          class="icon flex items-center justify-center hover:text-pink-500 hover:bg-gray-900 hover:rounded-full p-1 hover:cursor-pointer">
+          <span class="material-symbols-outlined">
+            Favorite
+          </span> 1k
+        </div>
+        <div
+          class="icon flex items-center justify-center hover:text-blue-500 hover:bg-gray-900 hover:rounded-full p-1 hover:cursor-pointer">
+          <span class="material-symbols-outlined">
+            bar_chart
+          </span> 1k
+        </div>
+        <div class="hover:cursor-pointer">
+          <span class="material-symbols-outlined">
+            bookmark
+          </span>
+          <span class="material-symbols-outlined">
+            upload
+          </span>
+        </div>
+      </div>
+
+      <div class="line h-[1px] w-full bg-gray-800"></div>
+
+      <div class="post  pt-[10px] pl-[10px] ">
+        <div class="flex">
+          <div class="image h-[50px]">
+            <img class="w-[60px] rounded-full"
+              src="https://assets.upstox.com/content/assets/images/news/shutterstock2546423521-1-1.webp" alt="">
+          </div>
+          <div class="content my-3">
+            <span class="font-bold hover:underline cursor-pointer text-white">Elon Musk</span> <span
+              class="text-gray-500">@ElonMusk · 6h </span>
+            <div class="postimg "> I spent $44 billion for this app and now Lizard boy just
+              decided to hit copy and paste.
+
+              It’s personal now.
+
+              See you in the cage, Zuck.
+              <div class="images w-full pt-[10px]  "><img
+                  src="https://assets.bwbx.io/images/users/iqjWHBFdfxIU/ikZbj_zpTumE/v0/-1x-1.webp"
+                  class=" w-full h-[500px]" alt=""></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="icons flex justify-between mx-4 my-4 text-sm text-gray-600">
+        <div
+          class="icon flex items-center justify-center hover:text-blue-500 hover:bg-gray-900 hover:rounded-full p-1 hover:cursor-pointer">
+          <span class="material-symbols-outlined">
+            chat_bubble
+          </span> 1k
+        </div>
+        <div
+          class="icon flex items-center justify-center hover:text-green-500 hover:bg-gray-900 hover:rounded-full p-1 hover:cursor-pointer">
+          <span class="material-symbols-outlined">
+            repeat
+          </span> 1k
+        </div>
+        <div
+          class="icon flex items-center justify-center hover:text-pink-500 hover:bg-gray-900 hover:rounded-full p-1 hover:cursor-pointer">
+          <span class="material-symbols-outlined">
+            Favorite
+          </span> 1k
+        </div>
+        <div
+          class="icon flex items-center justify-center hover:text-blue-500 hover:bg-gray-900 hover:rounded-full p-1 hover:cursor-pointer">
+          <span class="material-symbols-outlined">
+            bar_chart
+          </span> 1k
+        </div>
+        <div class="hover:cursor-pointer">
+          <span class="material-symbols-outlined">
+            bookmark
+          </span>
+          <span class="material-symbols-outlined">
+            upload
+          </span>
+        </div>
+      </div>
+
+
+      <div class="line h-[1px] w-full bg-gray-800"></div>
+
+    </div>
+    <div class="third  w-[350px] pt-[4px] px-4">
+      <div class="search mb-4">
+        <input type="text" class="w-full rounded-full bg-gray-900 text-white px-4 py-2" placeholder="Search" />
+      </div>
+
+      <!-- Sticky parent with spacing -->
+      <div class="sticky top-4 flex flex-col gap-4">
+        <!-- What's happening -->
+        <div class="whats bg-[#16181c] w-full rounded-xl overflow-hidden">
+          <h1 class="text-xl font-bold px-4 py-3">What's happening</h1>
+          <div class="space-y-1">
+            <div class="item px-4 py-3 hover:bg-[#1d1f23] cursor-pointer transition">
+              <div class="text-xs text-gray-500">Trending in India</div>
+              <div class="text-[15px] font-semibold">#Orry</div>
+              <div class="text-xs text-gray-500">40.2k Posts</div>
+            </div>
+            <div class="item px-4 py-3 hover:bg-[#1d1f23] cursor-pointer transition">
+              <div class="text-xs text-gray-500">Trending in India</div>
+              <div class="text-[15px] font-semibold">#Harry</div>
+              <div class="text-xs text-gray-500">40.2k Posts</div>
+            </div>
+            <div class="item px-4 py-3 hover:bg-[#1d1f23] cursor-pointer transition">
+              <div class="text-xs text-gray-500">Trending in India</div>
+              <div class="text-[15px] font-semibold">#Sigma Course</div>
+              <div class="text-xs text-gray-500">40.2k Posts</div>
+            </div>
+            <div class="item px-4 py-3 hover:bg-[#1d1f23] cursor-pointer transition">
+              <div class="text-xs text-gray-500">Trending in India</div>
+              <div class="text-[15px] font-semibold">#CodeWithHarry</div>
+              <div class="text-xs text-gray-500">40.2k Posts</div>
+            </div>
+          </div>
+          <div class="text-blue-500 px-4 py-3 hover:underline cursor-pointer text-sm font-semibold">
+            Show more
+          </div>
+        </div>
+
+        <!-- Who to follow -->
+        <div class="who bg-[#16181c] w-full rounded-xl overflow-hidden">
+          <h1 class="text-xl font-bold px-4 py-3">Who to follow</h1>
+          <div class="space-y-1">
+            <div class="flex justify-between items-center px-4 py-3 hover:bg-[#1d1f23] cursor-pointer transition">
+              <div class="flex gap-3 items-center">
+                <img class="w-10 h-10 rounded-full shrink-0"
+                  src="https://pbs.twimg.com/profile_images/1767351110228918272/3Pndc5OT_400x400.png" alt="vercel" />
+                <div>
+                  <div class="font-semibold text-[15px]">Vercel</div>
+                  <div class="text-gray-500 text-sm">@vercel</div>
+                </div>
+              </div>
+              <button
+                class="bg-white text-black px-4 py-1 rounded-full text-sm font-bold hover:cursor-pointer">Follow</button>
+            </div>
+
+            <div class="flex justify-between items-center px-4 py-3 hover:bg-[#1d1f23] cursor-pointer transition">
+              <div class="flex gap-3 items-center">
+                <img class="w-10 h-10 rounded-full shrink-0"
+                  src="https://www.npmjs.com/npm-avatar/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhdmF0YXJVUkwiOiJodHRwczovL3MuZ3JhdmF0YXIuY29tL2F2YXRhci84M2MyYTNmMmQ1MzM3ZTVkMDQ2ODBlNDE1MGFkMjA3Mz9zaXplPTQ5NiZkZWZhdWx0PXJldHJvIn0.Xn0C4gRaNitt1dVW0KQjqV0z8SAfoiJHhd5GfZO6Eeg"
+                  alt="react" />
+                <div>
+                  <div class="font-semibold text-[15px]">React</div>
+                  <div class="text-gray-500 text-sm">@react</div>
+                </div>
+              </div>
+              <button
+                class="bg-white text-black px-4 py-1 rounded-full text-sm font-bold hover:cursor-pointer">Follow</button>
+            </div>
+
+            <div class="flex justify-between items-center px-4 py-3 hover:bg-[#1d1f23] cursor-pointer transition">
+              <div class="flex gap-3 items-center">
+                <img class="w-10 h-10 rounded-full shrink-0"
+                  src="https://pbs.twimg.com/profile_images/989513875124117504/UNMIb20k_bigger.jpg" alt="shad" />
+                <div>
+                  <div class="font-semibold text-[15px]">Shad.js</div>
+                  <div class="text-gray-500 text-sm">@shad</div>
+                </div>
+              </div>
+              <button
+                class="bg-white text-black px-4 py-1 rounded-full text-sm font-bold hover:cursor-pointer">Follow</button>
+            </div>
+          </div>
+
+          <div class="text-blue-500 px-4 py-3 hover:underline cursor-pointer text-sm font-semibold">
+            Show more
+          </div>
+        </div>
+      </div>
+<div class="terms sticky top-[calc(100vh-100px)] text-xs text-gray-500 px-3 mt-[20px]">
+        <span class="hover:underline hover:cursor-pointer mr-[10px]">Terms of Services</span>
+        <span class="hover:underline hover:cursor-pointer mr-[10px]"> Privacy Policy</span>
+        <span class="hover:underline hover:cursor-pointer mr-[10px]">Cookie Policy</span>
+        <span class="hover:underline hover:cursor-pointer mr-[10px]"> Accessibility</span>
+        <span class="hover:underline hover:cursor-pointer mr-[10px]"> Ads info</span>
+        <span class="hover:underline hover:cursor-pointer mr-[10px]">More</span>
+        <span class="hover:underline hover:cursor-pointer mr-[10px]"> © 2024 X Corp.</span>
+      </div>
+
+     
+    </div>
+
+
+
+
+  </div>
+</body>
+
+</html>
